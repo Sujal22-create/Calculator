@@ -33,10 +33,22 @@ jobs:
       - name: Build
         run: npm run build
 
+     
+      - name: Build
+        run: npm run build
+
+      - name: Inspect build output
+        run: |
+          echo "=== GENERATED FILES ==="
+          find dist -type f
+          echo "=== GENERATED HTML ==="
+          cat dist/index.html
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+          
 
   deploy:
     environment:
