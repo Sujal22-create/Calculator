@@ -33,10 +33,6 @@ jobs:
       - name: Build
         run: npm run build
 
-     
-      - name: Build
-        run: npm run build
-
       - name: Inspect build output
         run: |
           echo "=== GENERATED FILES ==="
