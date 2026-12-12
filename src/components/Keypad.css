@@ -1,0 +1,15 @@
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 360px) {
+  .keypad {
+    gap: 8px;
+  }
+
+  .calculator-button {
+    min-height: 56px;
+  }
+}
